@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": 2,
+      "width": 2440,
+      "height": 1220
+    }
+  ],
+  "pieces": [
+    {
+      "id": 1,
+      "width": 400,
+      "height": 500,
+      "qty": 4,
+      "label": "侧板",
+      "color": "#4ade80"
+    },
+    {
+      "id": 2,
+      "width": 300,
+      "height": 500,
+      "qty": 4,
+      "label": "立板",
+      "color": "#60a5fa"
+    },
+    {
+      "id": 3,
+      "width": 420,
+      "height": 1200,
+      "qty": 1,
+      "label": "桌面",
+      "color": "#f59e0b"
+    },
+    {
+      "id": 4,
+      "width": 100,
+      "height": 500,
+      "qty": 3,
+      "label": "",
+      "color": "#e879f9"
+    },
+    {
+      "id": 5,
+      "width": 400,
+      "height": 230,
+      "qty": 3,
+      "label": "",
+      "color": "#34d399"
+    },
+    {
+      "id": 6,
+      "width": 500,
+      "height": 210,
+      "qty": 4,
+      "label": "",
+      "color": "#fb923c"
+    }
+  ],
+  "placements": [
+    { "id": 295, "boardId": 2, "pieceId": 2, "x": 926, "y": 706, "rotated": true },
+    { "id": 296, "boardId": 2, "pieceId": 2, "x": 926, "y": 403, "rotated": true },
+    { "id": 297, "boardId": 2, "pieceId": 1, "x": 423, "y": 0, "rotated": true },
+    { "id": 298, "boardId": 2, "pieceId": 1, "x": 423, "y": 403, "rotated": true },
+    { "id": 299, "boardId": 2, "pieceId": 1, "x": 423, "y": 806, "rotated": true },
+    { "id": 300, "boardId": 2, "pieceId": 1, "x": 926, "y": 0, "rotated": true },
+    { "id": 301, "boardId": 2, "pieceId": 3, "x": 0, "y": 0, "rotated": false },
+    { "id": 302, "boardId": 2, "pieceId": 6, "x": 1932, "y": 1010, "rotated": false },
+    { "id": 304, "boardId": 2, "pieceId": 6, "x": 1932, "y": 796, "rotated": false },
+    { "id": 306, "boardId": 2, "pieceId": 6, "x": 926, "y": 1010, "rotated": false },
+    { "id": 309, "boardId": 2, "pieceId": 2, "x": 1429, "y": 403, "rotated": true },
+    { "id": 310, "boardId": 2, "pieceId": 2, "x": 1429, "y": 706, "rotated": true },
+    { "id": 311, "boardId": 2, "pieceId": 6, "x": 1429, "y": 1010, "rotated": false },
+    { "id": 313, "boardId": 2, "pieceId": 5, "x": 1429, "y": 0, "rotated": true },
+    { "id": 316, "boardId": 2, "pieceId": 4, "x": 2231, "y": 0, "rotated": false },
+    { "id": 317, "boardId": 2, "pieceId": 5, "x": 1895, "y": 0, "rotated": true },
+    { "id": 318, "boardId": 2, "pieceId": 5, "x": 1662, "y": 0, "rotated": true },
+    { "id": 320, "boardId": 2, "pieceId": 4, "x": 2334, "y": 0, "rotated": false },
+    { "id": 321, "boardId": 2, "pieceId": 4, "x": 2128, "y": 0, "rotated": false }
+  ],
+  "nextBoardId": 6,
+  "nextPieceId": 7,
+  "nextPlacementId": 322,
+  "kerfMm": 3
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": 1,
+      "width": 2440,
+      "height": 1220
+    }
+  ],
+  "pieces": [
+    {
+      "id": 1,
+      "width": 1060,
+      "height": 280,
+      "qty": 2,
+      "label": "左/右侧板",
+      "color": "#4ade80"
+    },
+    {
+      "id": 2,
+      "width": 800,
+      "height": 280,
+      "qty": 2,
+      "label": "顶底板",
+      "color": "#60a5fa"
+    },
+    {
+      "id": 3,
+      "width": 800,
+      "height": 100,
+      "qty": 1,
+      "label": "固定中底撑板",
+      "color": "#f59e0b"
+    },
+    {
+      "id": 4,
+      "width": 760,
+      "height": 260,
+      "qty": 2,
+      "label": "层板",
+      "color": "#e879f9"
+    }
+  ],
+  "placements": [
+    {
+      "id": 22,
+      "boardId": 1,
+      "pieceId": 1,
+      "x": 0,
+      "y": 0,
+      "rotated": true
+    },
+    {
+      "id": 23,
+      "boardId": 1,
+      "pieceId": 1,
+      "x": 283,
+      "y": 0,
+      "rotated": true
+    },
+    {
+      "id": 24,
+      "boardId": 1,
+      "pieceId": 2,
+      "x": 566,
+      "y": 0,
+      "rotated": true
+    },
+    {
+      "id": 25,
+      "boardId": 1,
+      "pieceId": 2,
+      "x": 566,
+      "y": 803,
+      "rotated": false
+    },
+    {
+      "id": 26,
+      "boardId": 1,
+      "pieceId": 4,
+      "x": 849,
+      "y": 0,
+      "rotated": true
+    },
+    {
+      "id": 27,
+      "boardId": 1,
+      "pieceId": 4,
+      "x": 1112,
+      "y": 0,
+      "rotated": true
+    },
+    {
+      "id": 28,
+      "boardId": 1,
+      "pieceId": 3,
+      "x": 0,
+      "y": 1086,
+      "rotated": false
+    }
+  ],
+  "nextBoardId": 2,
+  "nextPieceId": 5,
+  "nextPlacementId": 29,
+  "kerfMm": 3
+}
