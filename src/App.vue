@@ -81,7 +81,7 @@ onMounted(async () => {
   const sampleName = new URLSearchParams(location.search).get('sample')
   if (sampleName && !/[^a-zA-Z0-9-]/.test(sampleName)) {
     try {
-      const res = await fetch('/samples/' + sampleName + '.json')
+      const res = await fetch('./samples/' + sampleName + '.json')
       if (!res.ok) throw new Error('not found')
       store.deserialize(await res.text())
       requestAnimationFrame(() => requestAnimationFrame(() => canvasView.value?.fitView()))
